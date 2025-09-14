@@ -1,0 +1,260 @@
+* {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+body {
+  margin: 0px;
+  padding: 0px;
+}
+.header {
+  height: 82px;
+  background-color: #1f98f0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.headernav {
+  width: 389px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.headernav a {
+  text-decoration: none;
+  color: #ffffff;
+  opacity: 70%;
+}
+.headernav a:hover {
+  opacity: 100%;
+
+  text-decoration: underline;
+}
+
+.header h1 {
+  font-family: "Lato";
+  font-size: 31px;
+  color: white;
+  font-weight: 700;
+}
+
+.download {
+  width: 184px;
+  height: 52px;
+  border-radius: 10px;
+  border: none;
+  font-size: 18px;
+  font-family: "Lato";
+  font-weight: 500;
+}
+
+.hero {
+  height: 870px;
+  background-color: #1f98f0;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.twobtn {
+  display: flex;
+  gap: 10px;
+}
+
+.herobutton {
+  width: 205px;
+  height: 60px;
+  border-radius: 20px;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+}
+.buttonimg {
+  height: 50px;
+}
+
+.heroabout {
+  width: 500px;
+}
+.heroabout h1 {
+  color: white;
+  font-size: 51px;
+  margin: 0px;
+  width: 500px;
+}
+.heroabout p {
+  color: white;
+  font-size: 20px;
+  font-family: "Lato";
+}
+
+.rasm {
+  position: absolute;
+}
+.rasm1 {
+  right: 200px;
+}
+.rasm2 {
+  right: 640px;
+  margin-top: 540px;
+}
+
+.logoss {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 60px;
+}
+
+.logos {
+  width: 1137px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 45px;
+}
+.features {
+  font-size: 38px;
+  font-family: "Lato";
+}
+.featuresinh2 {
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 25px;
+
+  color: #03101a;
+}
+.featutesininp {
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  color: #03101a;
+  opacity: 0.7;
+}
+
+.featuresindiv {
+  display: flex;
+  width: 570px;
+  gap: 30px;
+}
+.mainfeatures {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 112px;
+}
+
+.odamcardmain {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 60px;
+}
+
+.odamcard {
+  height: 234px;
+  width: 260px;
+  text-align: center;
+}
+.odamcard h2 {
+  font-size: 21px;
+}
+.odamcard p {
+  font-size: 16px;
+  color: #03101a;
+  opacity: 70%;
+}
+.umidjon1 {
+  height: 265px;
+  background-color: #1f98f0;
+  margin-top: 80px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.umidjon2 {
+  border-radius: 10px;
+  border: none;
+  font-size: 18px;
+}
+
+.healthycard {
+  width: 360px;
+  height: 440px;
+}
+
+.healthycard h1 {
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 34px;
+  color: #03101a;
+}
+
+.healthycard p {
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  color: #6d7073;
+  opacity: 0.7;
+}
+
+.healthycard a {
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 150%;
+  color: #1f98f0;
+}
+.healthycardmain {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+footer {
+    margin-top: 128px;
+    height: 413px;
+    background-color: #03101A;
+    color: white;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+.footercardmain {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.footercard {
+    height:213px;
+}
+
+.footercard div a {
+    text-decoration: none;
+    color: #FFFFFF;
+    opacity: 70%;
+}
+.btninput input {
+width: 229px;
+height: 41px;
+}
+.btninput button {
+width: 131px;
+height: 45px;
+background-color: #1F98F0;
+border: none;
+color: white;
+}
